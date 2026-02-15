@@ -1,100 +1,94 @@
-<div align="center">
+# 🚀 Pubg Pro: The Ultimate PC & Gameloop Optimizer
 
-<h1>Gameloop Pro</h1>
-An easy-to-use GFX App For Gameloop (PUBG Mobile)<br><br>
-Created by Thigan
+[![GitHub Stars](https://img.shields.io/github/stars/Thigan12/PubgPro?style=for-the-badge)](https://github.com/Thigan12/PubgPro)
+[![Python Version](https://img.shields.io/badge/python-3.8+-blue?style=for-the-badge&logo=python)](https://www.python.org/)
+[![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
 
+**Pubg Pro** is a high-performance utility designed to eliminate lag, reduce input delay, and maximize FPS for PUBG Mobile players on the Gameloop emulator. It combines advanced Windows registry tweaks, hardware calibrations, and emulator-specific optimizations into one powerful GUI.
 
+---
 
+## 💎 Full Feature List
 
+### 🖥️ Display & Monitor Optimization
+*   **Game Bar & DVR:** Disable Windows Game Bar & DVR background processes.
+*   **Fullscreen Optimizations (FSE):** Global FSE disabling for faster DX11/DX12 processing.
+*   **Transparency Effects:** Disable aero transparency to save GPU/DWM resources.
+*   **Focus Assist Fix:** Stop notifications from causing micro-stutters during gameplay.
+*   **GPU Scheduling (HAGS):** Enable Hardware-accelerated GPU scheduling.
+*   **MPO Fix (Multi-Plane Overlay):** Fix desktop flickering and stuttering issues.
+*   **VRR/G-Sync Optimization:** Lower latency in windowed modes for sync monitors.
 
-**English** | [**العربية**](./README.ar.md)
+### 🖱️ System Input (Pro Zero-Latency)
+*   **Keyboard Response:** Reduced delay and increased repeat rates for rapid fire/movement.
+*   **Mouse Precision:** Raw 1:1 linear movement by disabling "Enhance Pointer Precision".
+*   **Mouse/Kbd Queue Buffers:** Reduced data buffer size for faster click-to-screen response.
+*   **USB Power Management:** Disable Selective Suspend to prevent port-wake lag.
+*   **Accessibility Tweak:** Disable Sticky Keys and accidental pop-ups.
 
-</div>
+### ⚙️ CPU Performance Engine
+*   **Core Unparking:** Stop Windows from putting CPU cores to sleep.
+*   **CPU Idle States:** Keep clock speeds maximum and consistent.
+*   **C-States Management:** Prevent frequency drops during combat.
+*   **Win32 Priority:** Prioritize foreground games over background background services.
 
-------
-<br>
-Gameloop Pro is a professional utility tool that enables you to optimize your PUBG Mobile gaming experience on Gameloop emulator on PC. This tool supports all versions of PUBG Mobile, including:
+### 🌐 Advanced Network Performance
+*   **Nagle's Algorithm:** Disable packet bundling for instant data transmission (Low Ping).
+*   **Network Throttling:** Remove the network data cap in Windows 10/11.
+*   **Maximum Ports:** Increase TCP/IP port limit for better connection stability.
+*   **Chimney Offload:** Hardware-level network processing offload.
+*   **Wi-Fi Optimization:** Disable background scanning and enable Gaming Mode on WLAN.
+*   **DNS Changer:** One-click connect to Cloudflare, Google, AdGuard, or OpenDNS.
 
-*   PUBG Mobile Global
-*   PUBG Mobile VN
-*   PUBG Mobile TW
-*   PUBG Mobile KR
-*   Battlegrounds Mobile India
+### � Ultra Response Engine
+*   **HPET/Ticks Fix:** Disable High Precision Event Timer for 1:1 synchronization.
+*   **100% Responsiveness:** Remove the 20% system CPU reservation.
+*   **Telemetry Disable:** Stop Windows data collection during games.
+*   **Deep FSO Override:** Direct Fullscreen Optimization override for `androidemulator.exe`.
+*   **Net Mode Offload:** Force instant network packet processing.
 
-Features
---------
+### 🎮 Gameloop & GFX Tools
+*   **90/120 FPS Unlocker:** Force the emulator to run at higher refresh rates.
+*   **iPad View:** Custom 4:3 and iPad-style resolution scaling for better FOV.
+*   **Smart Engine Auto-Opt:** Automatically calculates memory and CPU core allocation.
+*   **Ultra Graphics:** Unlock HD, HDR, and Ultra HD textures with Extreme+ FPS.
+*   **Force Close Gameloop:** One-click kill for all stubborn Gameloop processes.
 
-### Change PUBG Mobile Graphics
+---
 
-With this option, you can change the graphics settings of PUBG Mobile on Gameloop. You have the following options:
+## 📦 Pro Gamer Tools
+*   **One-Click Ultra Optimize:** Apply all recommended competitive settings at once.
+*   **Temp File Cleaner:** Clear temporary files, Prefetch, and junk logs.
+*   **System Power Management:** Quickly switch between Balanced, High Performance, and Ultimate Performance plans.
+*   **Crosshair Overlay:** Built-in customizable crosshair for precise aiming.
 
-*   Smooth
-*   Balanced
-*   HD
-*   HDR
-*   **Ultra HD**
+---
 
-You can also choose between:
+## 📥 Installation & Usage
 
-*   Low
-*   Medium
-*   High
-*   Ultra
-*   Extreme (60 FPS)
-*   **Extreme+** (**90 FPS**)
-*   **Ultra Extreme** (**120 FPS**)
+### Method 1: Python Source (For Developers)
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Thigan12/PubgPro.git
+   cd PubgPro
+   ```
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Run the application (requires **Administrator privileges**):
+   ```bash
+   python main.py
+   ```
 
-### Optimize Gameloop & PC
+---
 
-This option allows you to optimize your Gameloop emulator and PC for better performance while playing PUBG Mobile. You have the following options:
+## 🛡️ Disclaimer
+This tool is a performance enhancer and does **not** modify game files or inject code into PUBG Mobile. However, it modifies system registry settings. Use it responsibly. We are not affiliated with Tencent, PUBG, or Gameloop.
 
-*   Temp Cleaner
-*   Gameloop Smart Settings
-*   Gameloop Optimizer
-*   Kill Gameloop Processes
+---
 
-### Create a Desktop Shortcut for PUBG Mobile
+## 🤝 Support
+If you find this tool helpful, consider giving it a ⭐ to support the development! 
 
-This option allows you to create a desktop shortcut for PUBG Mobile, making it easier for you to access the game.
-
-### DNS Changer
-
-Change your DNS settings effortlessly with the DNS Changer feature. Enjoy a better internet experience with just a few clicks.
-
-### IPad View
-
-Change resolution settings to simulate an iPad-like display with one click and get game layout.
-
-Usage
------
-
-There is 2 ways to run the tool
-### 1- Download and Run
-To use this tool, run it on your PC. Follow the on-screen instructions to change the graphics settings, optimize Gameloop and PC, or create a desktop shortcut for PUBG Mobile.
-
-
-
-### 2- Python
-Download the source code, then install the necessary dependencies to run it:
-```shell
-pip install -r requirements.txt
-```
-After the installation is complete, run the tool:
-```shell
-python main.py
-```
-
-Screenshots
------------
-
-Here's a screenshot of the Gameloop Pro:
-
-![Gameloop Pro screenshot](./images/mk-pubg-mobile-tool.png)
-![Gameloop Pro Optimize screenshot](./images/mk-pubg-mobile-tool-optimize.png)
-![Gameloop Pro About screenshot](./images/mk-pubg-mobile-tool-about.png)
-
-Note
-----
-
-This tool is not affiliated with PUBG Mobile or Gameloop. Use at your own risk.
+**Created by Thigan**
